@@ -1,0 +1,5 @@
+/Users/mac/Desktop/java-projects/spring-boot-exception-handling-practice/src/main/java/com/example/exceptionhandling/advice/GlobalExceptionHandler.java
+/Users/mac/Desktop/java-projects/spring-boot-exception-handling-practice/src/main/java/com/example/exceptionhandling/exception/CustomException.java
+/Users/mac/Desktop/java-projects/spring-boot-exception-handling-practice/src/main/java/com/example/exceptionhandling/controller/UserController.java
+/Users/mac/Desktop/java-projects/spring-boot-exception-handling-practice/src/main/java/com/example/exceptionhandling/exception/ResourceNotFoundException.java
+/Users/mac/Desktop/java-projects/spring-boot-exception-handling-practice/src/main/java/com/example/exceptionhandling/SpringBootExceptionHandlingPracticeApplication.java
